@@ -1,4 +1,4 @@
-# ☕ Starbucks Supervisor ➔ 💻 Future Software Engineer at LY Corp
+# ☕ Starbucks Supervisor ➔ 💻 Future Software Engineer in JAPAN
 
 ## 📝 About Me
 
